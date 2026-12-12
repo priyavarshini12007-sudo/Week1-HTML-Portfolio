@@ -1,8 +1,23 @@
 
-/* Google Font */
+/* =====================================================
+   WEEK 2 INTERNSHIP - PERSONAL PORTFOLIO WEBSITE
+   External CSS Stylesheet
+   Purpose: Style the portfolio and make it responsive
+   ===================================================== */
+
+
+/* 1. GOOGLE FONT
+   Import Poppins from Google Fonts for a clean,
+   modern and consistent appearance.
+*/
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-/* General Styling */
+
+/* 2. GENERAL STYLING
+   Apply common settings to all HTML elements.
+   box-sizing makes width and height calculations easier.
+   Smooth scrolling improves navigation between sections.
+*/
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +25,9 @@
     scroll-behavior: smooth;
 }
 
+/* Set the overall font, dark background, text colour
+   and line spacing for the entire webpage.
+*/
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #100d1c;
@@ -17,25 +35,39 @@ body {
     line-height: 1.7;
 }
 
-/* Header */
+
+/* 3. HEADER STYLING
+   Centre the introductory content and add spacing.
+   A purple gradient creates an attractive header.
+*/
 header {
     text-align: center;
     padding: 80px 20px;
     background: linear-gradient(135deg, #241344, #56358c);
 }
 
+/* Style the main portfolio heading.
+   Use lavender text and a bottom margin.
+*/
 header h1 {
     font-size: 42px;
     color: #e3c7ff;
     margin-bottom: 10px;
 }
 
+/* Set the colour and spacing of header paragraphs.
+*/
 header p {
     color: #eee5ff;
     margin: 5px;
 }
 
-/* Navigation */
+
+/* 4. NAVIGATION BAR
+   Keep the navigation centred and visible while scrolling.
+   position: sticky keeps it near the top of the screen.
+   z-index prevents other content from covering it.
+*/
 nav {
     text-align: center;
     padding: 18px;
@@ -45,6 +77,9 @@ nav {
     z-index: 10;
 }
 
+/* Style navigation links with lavender colour.
+   The 0.3-second transition creates a smooth colour change.
+*/
 nav a {
     color: #d9b8ff;
     text-decoration: none;
@@ -53,11 +88,19 @@ nav a {
     transition: color 0.3s;
 }
 
+/* NAVIGATION HOVER EFFECT:
+   When the mouse moves over a navigation link,
+   its text colour changes to white (#ffffff).
+*/
 nav a:hover {
     color: #ffffff;
 }
 
-/* Sections */
+
+/* 5. GENERAL SECTION STYLING
+   Limit section width to 1000px and centre each section.
+   Add padding, rounded corners and a subtle shadow.
+*/
 section {
     max-width: 1000px;
     margin: 40px auto;
@@ -67,17 +110,26 @@ section {
     box-shadow: 0 5px 20px rgba(0,0,0,0.3);
 }
 
+/* Apply lavender colour and consistent spacing
+   to all second-level headings.
+*/
 h2 {
     color: #d9b8ff;
     margin-bottom: 20px;
     font-size: 28px;
 }
 
-/* About Section */
+
+/* 6. ABOUT ME SECTION
+   Centre the profile information and image.
+*/
 #about {
     text-align: center;
 }
 
+/* Make the profile image circular using border-radius.
+   Set its dimensions to 150 x 150 pixels.
+*/
 #about img {
     width: 150px;
     height: 150px;
@@ -86,7 +138,11 @@ h2 {
     margin: 20px 0;
 }
 
-/* Skills */
+
+/* 7. SKILLS SECTION
+   Add left spacing to the skills list.
+   Separate individual list items for readability.
+*/
 #skills ul {
     padding-left: 25px;
 }
@@ -95,17 +151,30 @@ h2 {
     margin: 10px 0;
 }
 
-/* Projects */
+
+/* 8. PROJECTS SECTION - CSS FLEXBOX
+   Use Flexbox to arrange the three project cards.
+   flex-wrap allows cards to move to another row
+   when there is not enough horizontal space.
+   gap adds 20px spacing between the cards.
+*/
 #projects {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
+/* Make the Projects heading occupy the full row.
+*/
 #projects h2 {
     width: 100%;
 }
 
+/* PROJECT CARD STYLING:
+   flex: 1 1 250px allows cards to grow and wrap.
+   Add internal spacing and rounded corners.
+   Transitions animate movement and background colour.
+*/
 #projects article {
     flex: 1 1 250px;
     padding: 25px;
@@ -114,30 +183,48 @@ h2 {
     transition: transform 0.3s, background-color 0.3s;
 }
 
+/* PROJECT CARD HOVER EFFECT:
+   Move the card upward by 8 pixels.
+   Change its background to #453064.
+   Both effects transition smoothly over 0.3 seconds.
+*/
 #projects article:hover {
     transform: translateY(-8px);
     background-color: #453064;
 }
 
+/* Style the title of each individual project card.
+*/
 #projects h3 {
     color: #d9b8ff;
     margin-bottom: 12px;
 }
 
-/* Contact */
+
+/* 9. CONTACT SECTION
+   Use a lavender colour for contact links.
+*/
 #contact a {
     color: #c9a1ff;
 }
 
+/* Add spacing above the contact form.
+*/
 form {
     margin-top: 20px;
 }
 
+/* Display form labels on separate lines.
+*/
 label {
     display: block;
     margin-bottom: 5px;
 }
 
+/* STYLE INPUT FIELDS AND TEXT AREAS:
+   Set full width, internal spacing and rounded corners.
+   Use a dark background with white text.
+*/
 input, textarea {
     width: 100%;
     padding: 12px;
@@ -148,10 +235,17 @@ input, textarea {
     font-family: inherit;
 }
 
+/* Highlight input fields when selected by the user.
+*/
 input:focus, textarea:focus {
     outline: 2px solid #b98aff;
 }
 
+
+/* 10. BUTTON STYLING
+   Set button size, colour, rounded corners and cursor.
+   Transition creates smooth hover animations.
+*/
 button {
     padding: 12px 25px;
     border: none;
@@ -163,12 +257,21 @@ button {
     transition: background-color 0.3s, transform 0.3s;
 }
 
+/* BUTTON HOVER EFFECT:
+   Change the background from #9865d9 to #b98aff.
+   Increase button size to 105% using scale(1.05).
+   Both changes take 0.3 seconds.
+*/
 button:hover {
     background-color: #b98aff;
     transform: scale(1.05);
 }
 
-/* Footer */
+
+/* 11. FOOTER STYLING
+   Centre the footer text and provide spacing.
+   Use a dark purple background and light text.
+*/
 footer {
     text-align: center;
     padding: 30px;
@@ -176,33 +279,54 @@ footer {
     color: #cbbce0;
 }
 
-/* Mobile Responsive Design */
+
+/* 12. MOBILE RESPONSIVE DESIGN
+   Apply these styles when the screen width is
+   600 pixels or less.
+   This improves readability on mobile devices.
+*/
 @media (max-width: 600px) {
 
+    /* Reduce the main heading size on mobile.
+    */
     header h1 {
         font-size: 30px;
     }
 
+    /* Adjust navigation spacing and font size
+       to fit smaller screens.
+    */
     nav a {
         display: inline-block;
         margin: 5px 8px;
         font-size: 14px;
     }
 
+    /* Reduce section margins and padding on mobile.
+    */
     section {
         margin: 20px 12px;
         padding: 22px;
     }
 
+    /* Stack project cards vertically instead of
+       displaying them side by side.
+    */
     #projects {
         flex-direction: column;
     }
 
+    /* Make each project card use the available width.
+    */
     #projects article {
         width: 100%;
     }
 
+    /* Reduce section heading size for mobile screens.
+    */
     h2 {
         font-size: 23px;
     }
 }
+
+/* END OF WEEK 2 PORTFOLIO STYLESHEET */
