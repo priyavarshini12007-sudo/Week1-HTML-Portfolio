@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,6 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Priya Varshini | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -15,6 +17,11 @@
         <h1>Priya Varshini</h1>
         <p>Computer Science Engineering Student</p>
         <p>Welcome to my personal portfolio!</p>
+
+        <!-- Dark / Light Mode Button -->
+        <button id="themeButton" type="button">
+            🌙 Dark Mode
+        </button>
     </header>
 
     <!-- Navigation -->
@@ -87,7 +94,9 @@
             </a>
         </p>
 
-        <form>
+        <!-- Contact Form -->
+        <form id="contactForm" novalidate>
+
             <label for="name">Name:</label>
             <input type="text" id="name" name="name"
                    placeholder="Enter your name" required>
@@ -96,9 +105,11 @@
 
             <label for="email">Email:</label>
             <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
+                   placeholder="Enter your email">
 
-            <br><br>
+            <p id="emailError" aria-live="polite"></p>
+
+            <br>
 
             <label for="message">Message:</label>
             <textarea id="message" name="message"
@@ -108,14 +119,24 @@
             <br><br>
 
             <button type="submit">Send Message</button>
+
         </form>
     </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" type="button"
+            style="display: none;">
+        ↑ Back to Top
+    </button>
 
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 Priya Varshini. All rights reserved.</p>
         <p>Thank you for visiting my portfolio!</p>
     </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
 
 </body>
 </html>
